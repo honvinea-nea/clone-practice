@@ -1,11 +1,159 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
      <meta charset="UTF-8">
      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <title>Document</title>
+     <title>SneakerHub - The Sneaker Marketplace</title>
+     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-     
+
+     <!-- ===== HEADER / NAV ===== -->
+     <header class="header">
+          <nav class="navbar">
+               <div class="nav-container">
+                    <div class="logo">SneakerHub</div>
+                    <div class="nav-search">
+                         <input type="text" placeholder="Search sneakers..." class="search-input">
+                         <button class="search-btn">🔍</button>
+                    </div>
+                    <ul class="nav-menu">
+                         <li><a href="#home">Home</a></li>
+                         <li><a href="#browse">Browse</a></li>
+                         <li><a href="#sell">Sell</a></li>
+                         <li><a href="#signin">Sign In</a></li>
+                         <li><a href="#signup" class="btn-signup">Sign Up</a></li>
+                    </ul>
+                    <div class="cart-icon">🛒 <span class="cart-badge">0</span></div>
+               </div>
+          </nav>
+     </header>
+
+     <!-- ===== HERO SECTION ===== -->
+     <section class="hero">
+          <div class="hero-content">
+               <h1>Authentic Sneakers,<br>Zero Fakes</h1>
+               <p>Buy and sell verified sneakers with confidence. Fast shipping, buyer protection, 100% authentic.</p>
+               <div class="hero-buttons">
+                    <button class="btn btn-primary">Start Shopping</button>
+                    <button class="btn btn-secondary">Become a Seller</button>
+               </div>
+          </div>
+     </section>
+
+     <!-- ===== FEATURED PRODUCTS ===== -->
+     <section class="featured">
+          <div class="container">
+               <h2>Trending Now</h2>
+               <div class="product-grid" id="productGrid">
+                    <!-- Products will be injected by JS -->
+               </div>
+          </div>
+     </section>
+
+     <!-- ===== CATEGORIES ===== -->
+     <section class="categories">
+          <div class="container">
+               <h2>Shop by Category</h2>
+               <div class="category-grid">
+                    <div class="category-card">
+                         <div class="category-img">👟</div>
+                         <h3>Air Jordan</h3>
+                    </div>
+                    <div class="category-card">
+                         <div class="category-img">🏃</div>
+                         <h3>Running</h3>
+                    </div>
+                    <div class="category-card">
+                         <div class="category-img">⚽</div>
+                         <h3>Nike</h3>
+                    </div>
+                    <div class="category-card">
+                         <div class="category-img">🎾</div>
+                         <h3>Adidas</h3>
+                    </div>
+                    <div class="category-card">
+                         <div class="category-img">🌟</div>
+                         <h3>Exclusive Drops</h3>
+                    </div>
+                    <div class="category-card">
+                         <div class="category-img">💎</div>
+                         <h3>Limited Edition</h3>
+                    </div>
+               </div>
+          </div>
+     </section>
+
+     <!-- ===== BENEFITS SECTION ===== -->
+     <section class="benefits">
+          <div class="container">
+               <div class="benefit-item">
+                    <div class="benefit-icon">✓</div>
+                    <h3>100% Authentic</h3>
+                    <p>Every sneaker is verified by our experts</p>
+               </div>
+               <div class="benefit-item">
+                    <div class="benefit-icon">🚚</div>
+                    <h3>Fast Shipping</h3>
+                    <p>Ships within 48 hours</p>
+               </div>
+               <div class="benefit-item">
+                    <div class="benefit-icon">🛡️</div>
+                    <h3>Buyer Protection</h3>
+                    <p>Money-back guarantee on every order</p>
+               </div>
+               <div class="benefit-item">
+                    <div class="benefit-icon">💬</div>
+                    <h3>24/7 Support</h3>
+                    <p>We're here to help anytime</p>
+               </div>
+          </div>
+     </section>
+
+     <!-- ===== FOOTER ===== -->
+     <footer class="footer">
+          <div class="container">
+               <div class="footer-section">
+                    <h4>About Us</h4>
+                    <ul>
+                         <li><a href="#">About SneakerHub</a></li>
+                         <li><a href="#">Careers</a></li>
+                         <li><a href="#">Blog</a></li>
+                    </ul>
+               </div>
+               <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                         <li><a href="#">Contact Us</a></li>
+                         <li><a href="#">Track Order</a></li>
+                         <li><a href="#">Returns</a></li>
+                    </ul>
+               </div>
+               <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                         <li><a href="#">Privacy Policy</a></li>
+                         <li><a href="#">Terms & Conditions</a></li>
+                         <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+               </div>
+               <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <ul>
+                         <li><a href="#">Instagram</a></li>
+                         <li><a href="#">Twitter</a></li>
+                         <li><a href="#">Facebook</a></li>
+                    </ul>
+               </div>
+          </div>
+          <div class="footer-bottom">
+               <p>&copy; 2026 SneakerHub. All rights reserved.</p>
+          </div>
+     </footer>
+
+     <script src="script.js"></script>
 </body>
+
 </html>
